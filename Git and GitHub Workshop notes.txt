@@ -1,0 +1,23 @@
+
+1.commit
+2.revert changes
+3.branch
+
+4.README:
+Important points to put in a README file:
+1.Overview of the project
+2.Features of the project
+3.Tech stack(Technologies Used)
+4.Installation(If necessary) 
+5.Pre-requisites(If necessary)
+6.Project workflow(Frontend,Backend,API)
+7.Contributions
+
+pull request(pr)
+
+{Project title,project description ,tech stack}
+explain about your project
+Give me a well optimized readme file with the inputs that i have given ,give the result in JSON format
+
+
+
